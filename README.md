@@ -40,3 +40,7 @@ Raw k6 outputs (NDJSON, compressed) and logs for all runs are attached to the
 [v1.0-raw-data release](https://github.com/drphnd/PostgreSQL-17-JSONB-vs-MongoDB-8.0-BSON/releases/tag/v1.0-raw-data).
 Reassemble with `cat Riset_TA_raw_data.tar.part* | tar -xf -` after checking `sha256sum -c SHA256SUMS.txt`.
 The Yelp Open Dataset is not redistributed; download it from https://www.yelp.com/dataset.
+
+## Benchmark Result Data
+Hasil benchmark lengkap (k6 summaries, resource logs, query plans) tersedia di
+[Release v1.0-raw-data](https://github.com/drphnd/PostgreSQL-17-JSONB-vs-MongoDB-8.0-BSON/releases/tag/v1.0-raw-data).
