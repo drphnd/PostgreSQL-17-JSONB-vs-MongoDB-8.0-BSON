@@ -33,3 +33,10 @@ The `password123` strings are default credentials of local, throwaway Docker con
 
 ## Environment
 WSL2, AMD Ryzen 7 7745HX, 16 GB RAM; k6 0.51.0; PostgreSQL 17.11; MongoDB 8.0.34.
+
+## Raw data
+
+Raw k6 outputs (NDJSON, compressed) and logs for all runs are attached to the
+[v1.0-raw-data release](https://github.com/drphnd/PostgreSQL-17-JSONB-vs-MongoDB-8.0-BSON/releases/tag/v1.0-raw-data).
+Reassemble with `cat Riset_TA_raw_data.tar.part* | tar -xf -` after checking `sha256sum -c SHA256SUMS.txt`.
+The Yelp Open Dataset is not redistributed; download it from https://www.yelp.com/dataset.
